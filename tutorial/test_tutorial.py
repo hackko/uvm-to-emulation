@@ -45,6 +45,10 @@ async def tutorial_test(dut):
         recs.append(unpack(int(dut.rec_data.value)))
     await RisingEdge(dut.clk); dut.rec_pop.value = 0
 
+    if os.environ.get("TRACE"):
+        print("intent(gap,data) =", intent)
+        for r in recs: print("TRACE", r)
+
     # 4) COMPARAR
     fires = [r for r in recs if r["fire"]]
     resps = [r for r in recs if r["resp_valid"]]
