@@ -14,7 +14,7 @@
 
 PY ?= python3
 
-.PHONY: check lint unit sim emu test bugs experiments svcheck clean
+.PHONY: check lint unit sim emu test bugs experiments svcheck tutorial clean
 
 check:
 	@for t in iverilog verilator $(PY); do printf "%-10s" $$t; (which $$t >/dev/null && echo ok) || echo "MISSING"; done
@@ -38,6 +38,9 @@ emu:
 	$(PY) scripts/run.py emu raw
 
 test: lint unit sim emu
+
+tutorial:
+	$(PY) tutorial/run_tutorial.py
 
 svcheck:
 	$(PY) scripts/check_sv_reference.py $(UVM_SRC)

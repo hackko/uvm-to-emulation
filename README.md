@@ -42,6 +42,7 @@ Tested with Icarus 12.0, Verilator 5.020, Python 3.13, cocotb 2.1.0, pyuvm 5.0.0
 | `scripts/run.py` | Build and run one test. `scripts/experiments.py` runs all experiments. |
 | `sv_reference/` | The same testbench in SystemVerilog UVM. **Compiled with slang against the official UVM sources, not simulated.** |
 | `docs/GUIA.md` | **Start here (Spanish):** step-by-step guide, every English term explained, exercises, glossary. |
+| `docs/TUTORIAL_TRANSACTOR.md` | **Build one yourself (Spanish):** step-by-step tutorial around a ~120-line SystemVerilog example in `tutorial/` (`python3 tutorial/run_tutorial.py`). |
 | `docs/CAMBIOS_PARA_EMULACION.md` | The conversion recipe: what changes, what doesn't, in what order. |
 | `docs/PREGUNTAS_REPASO.md` | Review questions, with answers built on this repo's real numbers. |
 | `docs/EXPERIMENTOS.md` | Auto-generated results of all experiments. |
